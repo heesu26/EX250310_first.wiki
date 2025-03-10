@@ -1,6 +1,7 @@
 Welcome to the EX250310_first wiki!
 
 [naver](https:www.naver.com)
+
 *[[C언어주요문법정리(챗gpt)]]
 
 ***
