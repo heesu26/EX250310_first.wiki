@@ -11,6 +11,13 @@ Welcome to the EX250310_first wiki!
 -1
 -2
 
+#include <stdio.h>
+int main()
+{
+  return 0;
+}
+
+
 ‘‘‘
 #include<stdio.h>
 int main
